@@ -85,27 +85,27 @@ https://vcicio.github.io/US-EPG/
 
 ## Current Source Status
 <!-- EPG_STATUS_START -->
-Last updated: **2026-11-29 02:47:54 AM CST**
+Last updated: **2026-11-29 02:37:16 PM CST**
 
-Programmes kept in latest build: **485443**
+Programmes kept in latest build: **61995**
 
-Window start: `2026-11-29T07:24:14.044591+00:00`
-Window end: `2026-12-09T07:24:14.044591+00:00`
+Window start: `2026-11-29T20:29:02.550011+00:00`
+Window end: `2026-12-09T20:29:02.550011+00:00`
 
 ### Source health
 
 | Source | Status | Notes |
 |---|---|---|
-| `https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz` | Working |  |
+| `https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz` | Failed | parse failed: XML parse failed for https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz: /home/runner/work/US-EPG/US-EPG/work/source_1.xml.gz. Preview: '<?xml version="1.0" encoding="UTF-8" ?>\n<tv generator-info-name="none" generator-info-url="none">\n  <channel id="K28JL-D.us_locals1">\n    <icon src="http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?' |
 | `https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz` | Working |  |
 | `https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz` | Working |  |
 
 ### Summary
 
-- Working sources: **3**
-- Failed sources: **0**
+- Working sources: **2**
+- Failed sources: **1**
 
-All configured sources succeeded in the latest build.
+**Warning:** The latest published EPG may be incomplete because one or more sources failed.
 
 <!-- EPG_STATUS_END -->
 
