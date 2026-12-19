@@ -85,12 +85,12 @@ https://vcicio.github.io/US-EPG/
 
 ## Current Source Status
 <!-- EPG_STATUS_START -->
-Last updated: **2026-12-19 07:27:50 AM CST**
+Last updated: **2026-12-19 12:19:58 PM CST**
 
-Programmes kept in latest build: **447436**
+Programmes kept in latest build: **408864**
 
-Window start: `2026-12-19T12:01:13.135950+00:00`
-Window end: `2026-12-29T12:01:13.135950+00:00`
+Window start: `2026-12-19T17:01:34.418950+00:00`
+Window end: `2026-12-29T17:01:34.418950+00:00`
 
 ### Source health
 
